@@ -7,21 +7,21 @@
 ##Translation
 
 
-4   *All-conquering Sleep*
 
-5   *could not overcome him, as he tossed and turned,*
 
-6   **longing for manly, courageous, strong Patroclus,**
+5   *All-conquering [Sleep] could not overcome him, as he tossed and turned,*
 
-7   **thinking of all he’d done with him, all the pain**
+6   **Longing for manly, courageous, strong Patroclus,**
 
-8   **they’d suffered, as they’d gone through wars with other men**
+7   **For all he’d done with him, all the pain they’d suffered,**
 
-9   **and with the perilous sea. As he kept remembering,**
+8   **As they’d gone through wars with other men and with the perilous sea**
 
-10   *he cried heavy tears, sometimes lying on his side,*
+9   **As he kept remembering, he cried heavy tears,**
 
-11   *sometimes on his back or on his face.*
+10   *Sometimes lying on his side, sometimes on*
+
+11   *His back or on his face.*
 
 
 ---
@@ -62,8 +62,9 @@
 ![Editor Quote Finish, 24.10](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311RN-0481.tif&RGN=0.223,0.2905,0.414,0.0225&WID=9000&CVT=JPEG)
 
 
-*All-conquering Sleep could not overcome [Achilles]. As he tossed and turned, he cried heavy tears, sometimes lying on his side, sometimes on his back or on his face.*
+*All-conquering [Sleep] could not overcome him, as he tossed and turned,*
 
+*Sometimes lying on his side, sometimes on [his back or on his face]*
 
 ---
 
