@@ -60,9 +60,4 @@
 
 - Aristophanes tried to athetize the lines
 
-- 'This' should be connected to the lines above
-
-- In order that ποθέων is κοινόν
-
-- Or you could punctuate at τὸ κύματα πείρων
-
+- If you don't want to athetize the lines, then either the verb (ποθέων) should qualify everything(the main verbs, ) or there needs to be explicit punctuation after τὸ κύματα πείρων.
