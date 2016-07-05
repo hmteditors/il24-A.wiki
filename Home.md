@@ -1,10 +1,10 @@
 
 
-**Athetization Lines 6-9**
+##Athetization Lines 6-9
 ![Venetus A](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311RN-0481.tif&RGN=0.178,0.1839,0.473,0.1291&WID=9000&CVT=JPEG).
 
 
-**Translation**
+##Translation
 
 
 4   *All-conquering Sleep*
@@ -26,7 +26,7 @@
 
 ---
 
-**Scholion**
+##Scholion
 
 ![Scholion](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311RN-0481.tif&RGN=0.219,0.0878,0.608,0.0661&WID=9000&CVT=JPEG)
 
@@ -38,7 +38,7 @@
 
 ---
 
-**Summary**
+##Summary
 
 
 >ἕως τῶν μιμνησκόμενος ἀθετοῦνται στίχοι τέσσαρες ὅτι ευτελής εισι ἀρθεντων δὲ αὐτῶν καὶ ἐμφαντικώτερον δηλουται ἡ τοῦ ἀχιλέως λύπη.
@@ -52,9 +52,9 @@
 
 ---
 
-## [HIS VERSION...]
+##  Scholiast's Version
 
-- He quotes the lines as he thinks they should be...
+- He quotes the lines as he thinks they should be
 
 
 
@@ -67,7 +67,7 @@
 
 ---
 
-## [PROBLEMS]
+## Problems
 
 - The words ἀνδροτῆτα and μένος don't differ
 - And Homer never uses ἀνδροτῆτα for άνδρείαν, instead he uses  ἡνορέαν
@@ -89,18 +89,25 @@
 
 ---
 
-## Parallel examples in scholia
+## Parallel Example in Scholia
 
+![Parallel](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA026RN-0027.tif&RGN=0.164,0.3836,0.379,0.039&WID=9000&CVT=JPEG)
 
----
-
-## What's important?
-
-
+![Parallel](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA026RN-0027.tif&RGN=0.081,0.3836,0.083,0.0443&WID=9000&CVT=JPEG)
 
 ---
 
-## Where would you go next?
+## What's Important?
+
+- Glimpse at the methodical steps and proper discourse involved with manipulating/editing the text, giving us as modern-day editors insight on how ancient scholars might have read, discussed, and produced texts
+
+- Even when the text itself doesn't meet the expectation of the editor, the choice of leaving the text in an altered form is still presented as a valid option
+
+- In some cases, the scholion itself leaves the Iliadic text unaltered, not manipulating the manuscript, choosing instead to offer a certain level of help in how to properly interpret the true meaning of the Epic.
+
+---
+
+## Where Would You Go Next?
 
 
 ---
