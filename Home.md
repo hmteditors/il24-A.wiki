@@ -1,7 +1,9 @@
 
 
 **Athetization Lines 6-9**
+
 [Venetus A](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311RN-0481.tif&RGN=0.178,0.1839,0.473,0.1291&WID=9000&CVT=JPEG)
+
 
 **Translation**
 
