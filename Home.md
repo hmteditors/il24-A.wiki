@@ -30,8 +30,30 @@
 
 ἕως τῶν μιμνησκόμενος ἀθετοῦνται στίχοι τέσσαρες ὅτι ευτελής εισι ἀρθεντων δὲ αὐτῶν καὶ ἐμφαντικώτερον δητουται ἡ τοῦ ἀχιλέως λύπη. ἀλλ εστρέφετ' ἔνθα καὶ ἔνθα ἄλλοτ' ἐπι πλευράς καὶ τοῖς αὐτοὶς καταγίνεται ἀνδροτῆτα καὶ μενος οὐδὲν γὰρ διαφέρει καὶ οὐδεποτ ἀνδροτῆτα εἴρηκε τήν ἀνδρείαν ἀλλ' ἡνορέαν. ἔχει καὶ τὸ δυσεξείληπτον τῶν μιμνησκόμενος καὶ γὰρ ἄνω εἴρηκεν ἑταίρου μεμνημένος προηθετοῦντο δὲ καὶ παρα αριστοφανει ταυτα δὲ ἤτοι συναπτέον τοῖς ἄνω ἵν' ηἶ κοινόν τὸ ποθέων ἡ ἀφ ετέρας ἀρχης ἀναγνωστεον ἵνα ὑποστείζωμεν ἐπι τὸ κύματα πείρων :- 
 
-1) 4 lines *are* athetized
+**Summary**
 
-2) they are *cheap*
+- 4 lines *are* athetized
+
+- Because they are cheap
+
+- When they are removed, the grief of Achilles is done more justice
+
+- He quotes the lines as he thinks they should be
+
+- The words ἀνδροτῆτα and μένος don't vary. 
+
+- And Homer never uses ἀνδροτῆτα for άνδρείαν, instead he uses  ἡνορέαν
+
+- τῶν μιμνησκόμενος is hard 
+
+- Homer mentions the 'thinking of his friend' in the lines above
+
+- Aristophanes tried to athetize the lines
+
+- 'This' should be connected to the lines above
+
+- In order that ποθέων is κοινόν
+
+- Or you could punctuate at τὸ κύματα πείρων
 
 
