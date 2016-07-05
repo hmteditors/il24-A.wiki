@@ -72,7 +72,7 @@
 
 - 4 lines *are* athetized
 
-- Because they are cheap (εὐτελής)
+- Because they are cheap (εὐτελής)
 
 - When they are removed, the grief of Achilles is done more justice
 
