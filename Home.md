@@ -60,4 +60,4 @@
 
 - Aristophanes tried to athetize the lines
 
-- If you don't want to athetize the lines, then either the verb (ποθέων) should qualify everything (the main verbs ἐστρέφετ' (5) and εἶβεν (9)) or there needs to be explicit punctuation after τὸ κύματα πείρων.
+- If you don't want to athetize the lines, then either the verb (ποθέων) should qualify everything (the main verbs ἐστρέφετ' (5) and εἶβεν (9) or there needs to be explicit punctuation after τὸ κύματα πείρων.
