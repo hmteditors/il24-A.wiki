@@ -109,5 +109,6 @@
 
 ## Where Would You Go Next?
 
-
----
+- Comparisons of these lines to the Venetus B, the Omega 1.12, the Upsilon 1.1, etc. in order to see how these lines might have persisted/evolved/died-out based off of other outside influences
+- Punctuation choices seen among the scribe's rendition in order to see the executive decision made by the scribe in who he supports: the opinion of the editor or the original work's own format?
+- Perhaps what maintains an "Aristarchan" vibe throughout the text in order to weigh the value of importance of which material comes first in priority, such as certain patterns where Aristarchus comes first, followed by Nicanor, etc. Such patterns help dictate the value regarding certain editors, their opinions, and how their opinions were reflected in the work done by the scribe of the Venetus A.
