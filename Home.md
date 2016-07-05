@@ -26,6 +26,9 @@
 
 **Scholion**
 
+![Scholion](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311RN-0481.tif&RGN=0.219,0.0878,0.608,0.0661&WID=9000&CVT=JPEG)
+
+
 πατρόκλου ποθέων:
 
 ἕως τῶν μιμνησκόμενος ἀθετοῦνται στίχοι τέσσαρες ὅτι ευτελής εισι ἀρθεντων δὲ αὐτῶν καὶ ἐμφαντικώτερον δητουται ἡ τοῦ ἀχιλέως λύπη. ἀλλ εστρέφετ' ἔνθα καὶ ἔνθα ἄλλοτ' ἐπι πλευράς καὶ τοῖς αὐτοὶς καταγίνεται ἀνδροτῆτα καὶ μενος οὐδὲν γὰρ διαφέρει καὶ οὐδεποτ ἀνδροτῆτα εἴρηκε τήν ἀνδρείαν ἀλλ' ἡνορέαν. ἔχει καὶ τὸ δυσεξείληπτον τῶν μιμνησκόμενος καὶ γὰρ ἄνω εἴρηκεν ἑταίρου μεμνημένος προηθετοῦντο δὲ καὶ παρα αριστοφανει ταυτα δὲ ἤτοι συναπτέον τοῖς ἄνω ἵν' ηἶ κοινόν τὸ ποθέων ἡ ἀφ ετέρας ἀρχης ἀναγνωστεον ἵνα ὑποστείζωμεν ἐπι τὸ κύματα πείρων :- 
@@ -38,7 +41,14 @@
 
 - When they are removed, the grief of Achilles is done more justice
 
-- He quotes the lines as he thinks they should be
+- He quotes the lines as he thinks they should be...
+
+![Editor Quote Start, 24.5](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311RN-0481.tif&RGN=0.227,0.1922,0.395,0.0278&WID=9000&CVT=JPEG)
+![Editor Quote Finish, 24.10](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA311RN-0481.tif&RGN=0.223,0.2905,0.414,0.0225&WID=9000&CVT=JPEG)
+
+
+*All-conquering Sleep could not overcome [Achilles]. As he tossed and turned, he cried heavy tears, sometimes lying on his side, sometimes on his back or on his face.*
+
 
 - The words ἀνδροτῆτα and μένος don't vary. 
 
@@ -55,5 +65,4 @@
 - In order that ποθέων is κοινόν
 
 - Or you could punctuate at τὸ κύματα πείρων
-
 
