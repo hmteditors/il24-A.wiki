@@ -68,33 +68,30 @@
 
 ---
 
-## Problems
+## Why athetize?
 
-- The words ἀνδροτῆτα and μένος don't differ
-- And Homer never uses ἀνδροτῆτα for άνδρείαν, instead he uses  ἡνορέαν
-- τῶν μιμνησκόμενος is hard (δυσεξείληπτον)
-- Homer mentions the 'thinking of his friend' in the lines above
+The scholiast finds a number of problems with the lines he'd like to athetize. First of all, he says, the words ἀνδροτῆτα and μένος don't really differ. As the meaning of the two words is basically the same, there is no point in keeping it in the text of the Iliad, according to the scholiast. He then goes on about the word ἀνδροτῆτα, because he thinks that the word ἀνδροτῆτα is never used for άνδρείαν and that instead 'Homer' uses  the word ἡνορέαν. 
+He then moves over to another point he finds problematic: τῶν μιμνησκόμενος is hard (δυσεξείληπτον) to unravel and understand. as Homer mentions the 'thinking of his friend' in the lines above. 
 
----
-
-## Athetesis
-
-- Aristophanes tried to athetize the lines
-
----
+As a little extra note the scholiast mentions the fact that Aristophanes tried to athetize the lines as well. Since he uses the imperfect tense here, it becomes clear (as the main text also shows) that Aristhophanes did not succeed in doing so, because the lines are still there. 
 
 >ταυτα δὲ ἤτοι συναπτέον τοῖς ἄνω ἵν' ηἶ κοινόν τὸ ποθέων ἡ ἀφ ετέρας ἀρχης ἀναγνωστεον ἵνα ὑποστείζωμεν ἐπι τὸ κύματα πείρων :-
 
-
-- If you don't want to athetize the lines, then either the verb (ποθέων) should qualify everything (the main verbs ἐστρέφετ' (5) and εἶβεν (9)) or there needs to be explicit punctuation after τὸ κύματα πείρων.
+The part of the scholion most difficult to understand follows 
+(as quoted above) and explains the way anyone should read the lines if he/she chooses not to athetize the lines. There are two possibilities. The first one is to let the verb ποθέων qualify everything: the main verbs ἐστρέφετ' (5) and εἶβεν (9). The second way to read the lines is to read explicit punctuation after τὸ κύματα πείρων.  
 
 ---
 
 ## Parallel Example in Scholia
 
+At this point it is interesting to look at a parallel example of this kind of scholion. Here follow the lines of the main text (Iliad 2.95-96) as well as the accompanying scholion:
+
 ![Parallel](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA026RN-0027.tif&RGN=0.164,0.3836,0.379,0.039&WID=9000&CVT=JPEG)
 
 ![Parallel](http://www.homermultitext.org/iipsrv?OBJ=IIP,1.0&FIF=/project/homer/pyramidal/VenA/VA026RN-0027.tif&RGN=0.081,0.3836,0.083,0.0443&WID=9000&CVT=JPEG)
+
+
+The scholion explains that the text needs punctuation after the word ἀγορή or that there needs to be a separation and a pause after the word γαῖα, in order that the words λαῶν ἱζόντων are common to the whole phrase. So this scholion tries to explain the same kind of problem with the punctuation and flow of the text as the scholion discussed in this blog post.
 
 ---
 
